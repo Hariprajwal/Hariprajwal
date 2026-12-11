@@ -11,7 +11,7 @@
 
   <!-- ⚡ LIVE CYBERPUNK TERMINAL TYPING ANIMATOR (Click to view all 90+ Repos) -->
   <a href="https://github.com/Hariprajwal?tab=repositories" title="Click to view all 90+ Public Repositories">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=1800&pause=550&color=7AA2F7&center=true&vCenter=true&multiline=false&width=840&height=45&lines=%E2%9A%A1%20LIVE%20RADAR%3A%2099%2B%20PUBLIC%20REPOSITORIES%20%5BCLICK%20TO%20BROWSE%5D;sudden-strike-forgotten-fronts;handy-automation-tools;equation-to-image;auto-trader-bot;sherlock;PROMPT-FOR-STUDYING-VTU-;instagram-reels-autopilot;mtech-cse-notes;EdgeSanskrit-TTS;HariAI;ECC-test;manhwahub;omni-route-guide;Voice-Frequency-Visualizer-Cymatics-Audio-Art-Generator;qiskit-qpe-simulator;privacy-policy;OmniRoute;agentic-awesome-skills;MAHE-BLR-CMAPUS-3D;jyothy-institute-of-technology-question-papers;whatsapp-custom-agent;softcopy-to-hardcopy;clean-text-typer;open_deep_research;webcam-pnp-watchdog;Autonomous-Vehicle-Safety-SIH26;freeCodeCamp;build-your-own-x;metadrive;PREVENT-PROMPT-INJECTION;handy-websites;HPCS-LAB;agency-agents;MY--RESUME;prompts.chat;youtube-shorts-to-instagram-reels-automation;openmpi-studio;universal-chat-agent;PG-CET-;system_prompts_leaks;happy-fathers-day;Anonymous-chat-bot-telegram;Ai-stock-calendar;Geneveda-Trial-and-Error;youtube-link-fetcher;Ekadashi-reminder;sankashti;Amavasya-api-;Ekadashi-api;Hari-AI;sankashti-api;AutoGifTagger;Vid2GIF;telegram-pinned-message-forwarder;TGForwarder;3D-Shatkona-Hexagram-Star-of-David;ollama-local-llm-server;AI-GENERATOR-;keyword-crawler-visualizer;Bail-Reckenor;sih_coalMine;Auto_gif_uploader-Giphy;YouTube2GIF;Collage-website-filesharing;AutoNumberTyper;GIF-DELETION;CORDINATES-;auto-video-downoloader-pyatogui;GIF-Automator;video-gif-pair-cleaner;7-lives;IdeaForge;Ganesha-manwa;TenorGIFUploader;LiveScreenOCR-screen-reader-;Amavasya;Alvas-Hackthon-Backend;Alvas-Hackthon-frontend;Bgs-hackthon-frontend;Ishttaa-TechCraft-Pvt-Ltd-Company-Probelm-Statement;hackthon-kssem-new;hackthon-kssem;Hackathon-idea-generator-;HariPrajwal-ek;ekadashi-bot-telegram;ekdashibot-telegram;TetherX_vIt;rmsit-hackthon-;hackthon-frontend-;HackALeague_-String_Matching-;astracode;SmartCodeHub;KrshinaBot;LLM-BESTCODE;Autogifuploader-Giffy;stickerbot---telegram-;manga-reader;ML_MINIPROJECT;%F0%9F%93%82%20Click%20Here%20To%20Explore%20All%2099%2B%20Repositories%20%E2%86%97" alt="Cyberpunk Typing Terminal Cycling All 90 Repos" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=1800&pause=550&color=7AA2F7&center=true&vCenter=true&multiline=false&width=840&height=45&lines=%E2%9A%A1%20LIVE%20RADAR%3A%20100%2B%20PUBLIC%20REPOSITORIES%20%5BCLICK%20TO%20BROWSE%5D;vaak-ai;sudden-strike-forgotten-fronts;handy-automation-tools;equation-to-image;auto-trader-bot;sherlock;PROMPT-FOR-STUDYING-VTU-;instagram-reels-autopilot;mtech-cse-notes;EdgeSanskrit-TTS;HariAI;ECC-test;manhwahub;omni-route-guide;Voice-Frequency-Visualizer-Cymatics-Audio-Art-Generator;qiskit-qpe-simulator;privacy-policy;OmniRoute;agentic-awesome-skills;MAHE-BLR-CMAPUS-3D;jyothy-institute-of-technology-question-papers;whatsapp-custom-agent;softcopy-to-hardcopy;clean-text-typer;open_deep_research;webcam-pnp-watchdog;Autonomous-Vehicle-Safety-SIH26;freeCodeCamp;build-your-own-x;metadrive;PREVENT-PROMPT-INJECTION;handy-websites;HPCS-LAB;agency-agents;MY--RESUME;prompts.chat;youtube-shorts-to-instagram-reels-automation;openmpi-studio;universal-chat-agent;PG-CET-;system_prompts_leaks;happy-fathers-day;Anonymous-chat-bot-telegram;Ai-stock-calendar;Geneveda-Trial-and-Error;youtube-link-fetcher;Ekadashi-reminder;sankashti;Amavasya-api-;Ekadashi-api;Hari-AI;sankashti-api;AutoGifTagger;Vid2GIF;telegram-pinned-message-forwarder;TGForwarder;3D-Shatkona-Hexagram-Star-of-David;ollama-local-llm-server;AI-GENERATOR-;keyword-crawler-visualizer;Bail-Reckenor;sih_coalMine;Auto_gif_uploader-Giphy;YouTube2GIF;Collage-website-filesharing;AutoNumberTyper;GIF-DELETION;CORDINATES-;auto-video-downoloader-pyatogui;GIF-Automator;video-gif-pair-cleaner;7-lives;IdeaForge;Ganesha-manwa;TenorGIFUploader;LiveScreenOCR-screen-reader-;Amavasya;Alvas-Hackthon-Backend;Alvas-Hackthon-frontend;Bgs-hackthon-frontend;Ishttaa-TechCraft-Pvt-Ltd-Company-Probelm-Statement;hackthon-kssem-new;hackthon-kssem;Hackathon-idea-generator-;HariPrajwal-ek;ekadashi-bot-telegram;ekdashibot-telegram;TetherX_vIt;rmsit-hackthon-;hackthon-frontend-;HackALeague_-String_Matching-;astracode;SmartCodeHub;KrshinaBot;LLM-BESTCODE;Autogifuploader-Giffy;stickerbot---telegram-;manga-reader;ML_MINIPROJECT;%F0%9F%93%82%20Click%20Here%20To%20Explore%20All%20100%2B%20Repositories%20%E2%86%97" alt="Cyberpunk Typing Terminal Cycling All 90 Repos" />
   </a>
 
   <br>
@@ -19,7 +19,7 @@
   <!-- 🚀 Social & Telemetry Badges -->
   <p align="center">
     <a href="https://github.com/Hariprajwal?tab=repositories">
-      <img src="https://img.shields.io/badge/REPOSITORIES-99%2B%20PUBLIC%20PROJECTS-00f5d4?style=for-the-badge&logo=github&logoColor=black" alt="90+ Public Repositories" />
+      <img src="https://img.shields.io/badge/REPOSITORIES-100%2B%20PUBLIC%20PROJECTS-00f5d4?style=for-the-badge&logo=github&logoColor=black" alt="90+ Public Repositories" />
     </a>
     <a href="https://hariprajwal.vercel.app" target="_blank">
       <img src="https://img.shields.io/badge/LIVE%20PLATFORM-hariprajwal.vercel.app-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Website" />
@@ -31,7 +31,7 @@
       <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://github.com/Hariprajwal?tab=repositories">
-      <img src="https://img.shields.io/badge/TELEMETRY-99%2B%20PROJECTS%20ACTIVE-bb9af7?style=for-the-badge&logo=git&logoColor=white" alt="Telemetry Status" />
+      <img src="https://img.shields.io/badge/TELEMETRY-100%2B%20PROJECTS%20ACTIVE-bb9af7?style=for-the-badge&logo=git&logoColor=white" alt="Telemetry Status" />
     </a>
     <a href="https://github.com/Hariprajwal?tab=repositories">
       <img src="https://img.shields.io/github/stars/Hariprajwal?style=for-the-badge&logo=github&color=ffb86c&logoColor=black&label=TOTAL%20STARS" alt="Total Stars" />
@@ -57,7 +57,7 @@ Check out my interactive platform live at **[hariprajwal.vercel.app](https://har
 ╭─────────────────────────────────────────────────────────────────────────────────────────────╮
 │  NODE     : Hari Prajwal (K R Hari Prajwal)       ARCH     : x86_64 / Edge Heterogeneous    │
 │  IDENTITY : AI Systems Crafter • 3D Sim Dev       LOCATION : Bengaluru, India               │
-│  STATUS   : 🟢 OVERCLOCKED [99+ Repos Built]      COMPILER : Python 3.12 • C++ • TypeScript │
+│  STATUS   : 🟢 OVERCLOCKED [100+ Repos Built]      COMPILER : Python 3.12 • C++ • TypeScript │
 │  MISSION  : Merging Vedic language preservation, real-world autonomy & edge intelligence.   │
 ╰─────────────────────────────────────────────────────────────────────────────────────────────╯
 ```
@@ -66,7 +66,7 @@ Check out my interactive platform live at **[hariprajwal.vercel.app](https://har
 class HariPrajwal:
     def __init__(self):
         self.name = "K R Hari Prajwal"
-        self.public_repositories = 99          # and counting...
+        self.public_repositories = 100          # and counting...
         self.core_domains = ["Edge AI", "Speech Synthesis", "3D Geospatial Twins", "LLM Security", "Media Automation"]
         self.active_obsessions = [
             "Running high-fidelity Sanskrit TTS on ultra-low-power CPU edge devices",
@@ -174,15 +174,16 @@ class HariPrajwal:
 
 ---
 
-### 🗂️ All 99+ Public Repositories (Interactive Matrix)
+### 🗂️ All 100+ Public Repositories (Interactive Matrix)
 <!-- REPOS_TABLE_START -->
 <details>
-<summary><b>📂 Explore All 99+ Public Repositories (Categorized Interactive Directory)</b></summary><br>
+<summary><b>📂 Explore All 100+ Public Repositories (Categorized Interactive Directory)</b></summary><br>
 
-#### 🧠 Autonomous Agents & LLM Architectures (34)
+#### 🧠 Autonomous Agents & LLM Architectures (35)
 
 | Repository | Language | Description |
 | :--- | :---: | :--- |
+| [**vaak-ai**](https://github.com/Hariprajwal/vaak-ai) | `Python` | An experimental AI research project exploring Sanskrit-grounded emergent communication, multi-agent learning, and neural communication optimization. |
 | [**PROMPT-FOR-STUDYING-VTU-**](https://github.com/Hariprajwal/PROMPT-FOR-STUDYING-VTU-) | `Code` | An AI-powered study companion for VTU engineering students. Explore carefully crafted prompts for ChatGPT and Gemini to understand complex concepts, master syllabus topics, solve problems step by step, prepare for examinations, and learn more effectively. Open-source resources built to make engineering education smarter and more accessible. |
 | [**instagram-reels-autopilot**](https://github.com/Hariprajwal/instagram-reels-autopilot) | `Python` | AI-powered autonomous Instagram Reels investigator & engagement agent using Playwright CDP, Groq LLM rotation, and stealth browsing. |
 | [**HariAI**](https://github.com/Hariprajwal/HariAI) | `Python` | Compact language model research, local AI experiments, and controlled continual learning under a 95 MB weight budget. |
